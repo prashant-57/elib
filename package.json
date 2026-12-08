@@ -1,0 +1,27 @@
+{
+  "name": "elib",
+  "version": "1.0.0",
+  "description": "this is ebook project",
+  "license": "ISC",
+  "author": "prashant",
+  "type": "commonjs",
+  "main": "index.js",
+  "keywords": [
+    "rest",
+    "api",
+    "express"
+  ],
+  "scripts": {
+    "dev": "nodemon server.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.75.0"
+  }
+}
